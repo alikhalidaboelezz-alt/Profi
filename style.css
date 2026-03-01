@@ -1,0 +1,100 @@
+body{
+background-color: rgb(175, 192, 212);
+text-align: center;
+margin: 50px;
+
+
+
+
+}
+.navbar{  
+text-align: left;
+font-size: 30px;
+background-color: rgb(190, 151, 22);
+padding: 20px;
+width: 400px;
+height: 80px;
+display: block;
+gap:calc(20px);
+margin: 20px;
+border-radius: 20px;
+}
+footer{
+background-color: brown;
+padding: 20px;
+
+
+border-radius: 20px;
+}
+h1{
+font-size: 60px;
+
+
+
+
+
+}
+#home{
+text-align: left;
+
+
+
+
+
+}
+.mandi{
+border: 2px solid white;
+background-color: rgb(191, 224, 224);
+padding: 20px;
+width: 400px;
+margin: 90px;
+gap: 20px;
+border-radius: 20px; 
+}
+.borger{
+
+border: 2px solid white;
+background-color: rgb(191, 224, 224);
+padding: 20px;
+width: 400px;
+margin: 90px;
+gap: 20px;
+border-radius: 20px; 
+display: block;
+
+
+
+}
+
+.pezza{border: 2px solid white;
+background-color: rgb(191, 224, 224);
+padding: 20px;
+width: 400px;
+margin: 90px;
+gap: 20px;
+border-radius: 20px; 
+display: block;}
+.contact{
+border: 2px solid white;
+background-color: darkseagreen;
+padding: 0px;
+gap: 20px;
+border-radius: 20px;
+
+
+}
+.btn{
+
+
+
+background-color: darkslateblue;
+color: black;
+padding: 10px;
+border-radius: 20px;
+
+
+}
+
+
+
+
